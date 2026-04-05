@@ -1,0 +1,45 @@
+{
+	"compiler": {
+		"version": "0.8.34+commit.80d5c536"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"SimpleStorage.sol": "simplestorage"
+		},
+		"evmVersion": "osaka",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"SimpleStorage.sol": {
+			"keccak256": "0xba03045e0c9614b93a7ecfdfeac54763b4753459cc16fd29d5e3c8d848d604de",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://74bd97aa964b71b22708676fdfa181db755acd896453b69bae2812926232e0ee",
+				"dweb:/ipfs/QmeMwQdibZg6F3h3fPqCUDHsAQzCRifLkyduJMXfbPXjQc"
+			]
+		}
+	},
+	"version": 1
+}
